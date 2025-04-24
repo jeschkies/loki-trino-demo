@@ -8,7 +8,7 @@ services:
     environment:
       POSTGRES_PASSWORD: postgres
       POSTGRES_USER: postgres
-      POSTGRES_DB: todoapp_development
+      POSTGRES_DB: todoapp
     ports:
       - "5432:5432"
     healthcheck:
@@ -19,22 +19,18 @@ services:
 
   web:
     build: .
-    command: bash -c "rm -f tmp/pids/server.pid && bundle exec rails s -p 3000 -b '0.0.0.0'"
     volumes:
       - .:/app
-      - bundle_cache:/usr/local/bundle
     ports:
-      - "3000:3000"
+      - "3000:80"
     depends_on:
       db:
         condition: service_healthy
     environment:
-      DATABASE_URL: postgres://postgres:postgres@db:5432/todoapp_development
-      RAILS_ENV: development
       DATABASE_HOST: db
       DATABASE_USERNAME: postgres
       DATABASE_PASSWORD: postgres
+      RAILS_MASTER_KEY: ${RAILS_MASTER_KEY}
 
 volumes:
   postgres_data:
-  bundle_cache:
