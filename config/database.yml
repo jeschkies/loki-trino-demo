@@ -7,12 +7,18 @@ default: &default
   host: <%= ENV.fetch("DATABASE_HOST") { "db" } %>
 
 development:
-  <<: *default
-  database: todoapp_development
+  encoding: unicode
+  adapter: sqlite3
+  database: db/development.sqlite3
+  pool: 5
+  timeout: 5000
 
 test:
-  <<: *default
-  database: todoapp_test
+  encoding: unicode
+  adapter: sqlite3
+  database: db/test.sqlite3
+  pool: 5
+  timeout: 5000
 
 production:
   <<: *default
