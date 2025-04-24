@@ -1,0 +1,35 @@
+<div class="max-w-lg mx-auto p-4">
+  <div class="mb-6">
+    <%= link_to "← Back to Todos", todos_path, class: "text-indigo-600 hover:text-indigo-900" %>
+  </div>
+
+  <div class="bg-white rounded-lg shadow p-6">
+    <h1 class="text-2xl font-bold mb-6">Edit Todo</h1>
+    
+    <%= form_with(model: @todo, local: true, class: "space-y-4") do |f| %>
+      <div>
+        <%= f.label :title, class: "block text-sm font-medium text-gray-700" %>
+        <%= f.text_field :title, class: "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" %>
+      </div>
+
+      <div>
+        <%= f.label :description, class: "block text-sm font-medium text-gray-700" %>
+        <%= f.text_area :description, rows: 3, class: "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" %>
+      </div>
+
+      <div>
+        <%= f.label :due_date, class: "block text-sm font-medium text-gray-700" %>
+        <%= f.date_field :due_date, class: "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" %>
+      </div>
+
+      <div class="flex items-center">
+        <%= f.check_box :completed, class: "h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded" %>
+        <%= f.label :completed, class: "ml-2 block text-sm text-gray-900" %>
+      </div>
+
+      <div>
+        <%= f.submit "Update Todo", class: "inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500" %>
+      </div>
+    <% end %>
+  </div>
+</div>
