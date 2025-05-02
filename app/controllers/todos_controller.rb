@@ -19,7 +19,7 @@ class TodosController < ApplicationController
     @todo = Todo.find(params[:id])
     @todo.toggle!
     @todo.save!
-    redirect_to todos_path, notice: "Todo updated successfully"
+    render :index, notice: "Todo updated successfully"
   end
 
 end

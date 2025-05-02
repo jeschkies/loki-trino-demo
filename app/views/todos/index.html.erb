@@ -33,9 +33,7 @@
         <% @todos.each do |todo| %>
           <div>
             <h3>
-              <%= button_to todos_path(todo), method: :patch do %>
-                <%= todo.completed ? "☒" : "☐" %>
-              <% end %>
+              <input name="terms" type="checkbox" role="switch" <%= todo.completed ? 'checked' : '' %> />
               <%= todo.title %>
             </h3>
               <% if todo.description.present? %>
