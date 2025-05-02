@@ -749,3 +749,967 @@ Processing by TodosController#index as HTML
 Completed 200 OK in 29ms (Views: 9.3ms | ActiveRecord: 1.2ms (1 query, 0 cached) | GC: 0.1ms)
 
 
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Started GET "/" for 127.0.0.1 at 2025-05-02 13:57:32 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /home/karsten/.local/share/gem/ruby/gems/railties-8.0.2/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /home/karsten/.local/share/gem/ruby/gems/railties-8.0.2/lib/rails/templates/rails/welcome/index.html.erb (Duration: 1.1ms | GC: 0.0ms)
+Completed 200 OK in 54ms (Views: 7.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/tasks" for 127.0.0.1 at 2025-05-02 13:57:37 +0200
+  
+ActionController::RoutingError (No route matches [GET] "/tasks"):
+  
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-05-02 13:57:37 +0200
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 13:58:01 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.5ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 23.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 30.4ms | GC: 0.0ms)
+Completed 200 OK in 110ms (Views: 32.3ms | ActiveRecord: 2.4ms (1 query, 0 cached) | GC: 2.0ms)
+
+
+Started GET "/assets/application-8b441ae0.css" for 127.0.0.1 at 2025-05-02 13:58:01 +0200
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 13:58:22 +0200
+  
+ActionController::RoutingError (No route matches [POST] "/todos"):
+  
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 13:59:33 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 12.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 13.6ms | GC: 0.0ms)
+Completed 200 OK in 73ms (Views: 15.6ms | ActiveRecord: 8.0ms (1 query, 0 cached) | GC: 12.1ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 13:59:35 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 6.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 7.9ms | GC: 0.0ms)
+Completed 200 OK in 20ms (Views: 8.1ms | ActiveRecord: 0.1ms (1 query, 0 cached) | GC: 1.0ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 13:59:36 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 6.4ms | GC: 0.9ms)
+  Rendered layout layouts/application.html.erb (Duration: 7.2ms | GC: 0.9ms)
+Completed 200 OK in 18ms (Views: 7.7ms | ActiveRecord: 0.1ms (1 query, 0 cached) | GC: 0.9ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:00:36 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 16.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 17.7ms | GC: 0.0ms)
+Completed 200 OK in 51ms (Views: 20.3ms | ActiveRecord: 2.3ms (1 query, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:00:42 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.7ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 5.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.4ms | GC: 0.0ms)
+Completed 200 OK in 16ms (Views: 6.8ms | ActiveRecord: 0.7ms (1 query, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:01:11 +0200
+  
+SyntaxError (/home/karsten/src/loki-trino-demo/app/controllers/todos_controller.rb:12: syntax errors found
+  [2m10 | [m      redirect_to todos_path, notice: "Todo created successfully"
+  [2m11 | [m    else
+[1;31m> [m[2m12 | [mend
+  [2m   | [m   [1;31m^[m unexpected end-of-input, assuming it is closing the parent top level context
+[1;31m> [m[2m13 | [m
+  [2m   | [m[1;31m^[m expected an `end` to close the `class` statement
+
+  [2m   | [m[1;31m^[m expected an `end` to close the `def` statement
+):
+  
+app/controllers/todos_controller.rb:12: syntax errors found
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:01:27 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.4ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 14.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 15.6ms | GC: 0.0ms)
+Completed 200 OK in 60ms (Views: 17.1ms | ActiveRecord: 2.9ms (1 query, 0 cached) | GC: 0.7ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:01:28 +0200
+  
+ActionController::RoutingError (No route matches [POST] "/todos"):
+  
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:01:49 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "Enable multiple users", "description" => "So far we only have one user", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+Completed 500 Internal Server Error in 15ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.7ms)
+
+
+  
+NameError (undefined local variable or method 'todo_params' for an instance of TodosController):
+  
+app/controllers/todos_controller.rb:8:in 'TodosController#create'
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:07:19 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "Enable multiple users", "description" => "So far we only have one user", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+Completed 500 Internal Server Error in 14ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.1ms)
+
+
+  
+NameError (undefined local variable or method 'to_params' for an instance of TodosController):
+  
+app/controllers/todos_controller.rb:8:in 'TodosController#create'
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:07:33 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 6.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 7.4ms | GC: 0.0ms)
+Completed 200 OK in 40ms (Views: 8.7ms | ActiveRecord: 1.4ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:07:45 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "Authenticate", "description" => "Allow multiple users", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+Completed 500 Internal Server Error in 13ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (undefined local variable or method 'todo_params' for an instance of TodosController):
+  
+app/controllers/todos_controller.rb:8:in 'TodosController#create'
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:11:08 +0200
+Processing by TodosController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 9.4ms | GC: 1.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 11.6ms | GC: 1.3ms)
+Completed 200 OK in 46ms (Views: 13.9ms | ActiveRecord: 1.8ms (1 query, 0 cached) | GC: 8.1ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:11:10 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "Authenticate", "description" => "Allow multiple users", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+Completed 500 Internal Server Error in 23ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 4.6ms)
+
+
+  
+NoMethodError (undefined method 'devise' for class User):
+  
+app/models/user.rb:4:in '<class:User>'
+app/models/user.rb:1:in '<main>'
+app/controllers/todos_controller.rb:10:in 'TodosController#create'
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Migrating to CreateUsers (20250502121439)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (3.6ms)[0m  [1m[35mCREATE TABLE "users" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "email_address" varchar NOT NULL, "password_digest" varchar NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mROLLBACK TRANSACTION /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Migrating to CreateUsers (20250502121439)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (3.4ms)[0m  [1m[35mCREATE TABLE "users" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "email_address" varchar NOT NULL, "password_digest" varchar NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mROLLBACK TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (1.2ms)[0m  [1m[35mDROP TABLE IF EXISTS "todos" /*application='Todoapp'*/[0m
+  [1m[35m (4.2ms)[0m  [1m[35mCREATE TABLE "todos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_todos_on_user_id" ON "todos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35mSQL (1.6ms)[0m  [1m[35mPRAGMA foreign_keys /*application='Todoapp'*/[0m
+  [1m[35mSQL (0.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys = ON /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA foreign_keys = OFF /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE TEMPORARY TABLE "atodos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mCREATE INDEX "tindex_atodos_on_user_id" ON "atodos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[35mSQL (0.8ms)[0m  [1m[32mINSERT INTO "atodos" ("id","title","description","completed","due_date","user_id","created_at","updated_at")
+                     SELECT "id","title","description","completed","due_date","user_id","created_at","updated_at" FROM "todos" /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mDROP TABLE "todos" /*application='Todoapp'*/[0m
+  [1m[35m (0.7ms)[0m  [1m[35mCREATE TABLE "todos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL, CONSTRAINT "fk_rails_d94154aa95"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_todos_on_user_id" ON "todos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[35mSQL (1.0ms)[0m  [1m[32mINSERT INTO "todos" ("id","title","description","completed","due_date","user_id","created_at","updated_at")
+                     SELECT "id","title","description","completed","due_date","user_id","created_at","updated_at" FROM "atodos" /*application='Todoapp'*/[0m
+  [1m[35m (1.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys = 0 /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA foreign_keys = 1 /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[31mROLLBACK TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (19.1ms)[0m  [1m[35mDROP TABLE IF EXISTS "todos" /*application='Todoapp'*/[0m
+  [1m[35m (0.8ms)[0m  [1m[35mCREATE TABLE "todos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_todos_on_user_id" ON "todos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35mSQL (1.6ms)[0m  [1m[35mPRAGMA foreign_keys /*application='Todoapp'*/[0m
+  [1m[35mSQL (0.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys = ON /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA foreign_keys = OFF /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE TEMPORARY TABLE "atodos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mCREATE INDEX "tindex_atodos_on_user_id" ON "atodos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[35mSQL (0.7ms)[0m  [1m[32mINSERT INTO "atodos" ("id","title","description","completed","due_date","user_id","created_at","updated_at")
+                     SELECT "id","title","description","completed","due_date","user_id","created_at","updated_at" FROM "todos" /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mDROP TABLE "todos" /*application='Todoapp'*/[0m
+  [1m[35m (0.6ms)[0m  [1m[35mCREATE TABLE "todos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL, CONSTRAINT "fk_rails_d94154aa95"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_todos_on_user_id" ON "todos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[35mSQL (1.0ms)[0m  [1m[32mINSERT INTO "todos" ("id","title","description","completed","due_date","user_id","created_at","updated_at")
+                     SELECT "id","title","description","completed","due_date","user_id","created_at","updated_at" FROM "atodos" /*application='Todoapp'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mPRAGMA defer_foreign_keys = 0 /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA foreign_keys = 1 /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[31mROLLBACK TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (1.2ms)[0m  [1m[35mDROP TABLE IF EXISTS "todos" /*application='Todoapp'*/[0m
+  [1m[35m (4.0ms)[0m  [1m[35mCREATE TABLE "todos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_todos_on_user_id" ON "todos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35mSQL (1.6ms)[0m  [1m[35mPRAGMA foreign_keys /*application='Todoapp'*/[0m
+  [1m[35mSQL (0.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys = ON /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA foreign_keys = OFF /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE TEMPORARY TABLE "atodos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mCREATE INDEX "tindex_atodos_on_user_id" ON "atodos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[35mSQL (0.7ms)[0m  [1m[32mINSERT INTO "atodos" ("id","title","description","completed","due_date","user_id","created_at","updated_at")
+                     SELECT "id","title","description","completed","due_date","user_id","created_at","updated_at" FROM "todos" /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mDROP TABLE "todos" /*application='Todoapp'*/[0m
+  [1m[35m (0.6ms)[0m  [1m[35mCREATE TABLE "todos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL, CONSTRAINT "fk_rails_d94154aa95"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_todos_on_user_id" ON "todos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[35mSQL (1.0ms)[0m  [1m[32mINSERT INTO "todos" ("id","title","description","completed","due_date","user_id","created_at","updated_at")
+                     SELECT "id","title","description","completed","due_date","user_id","created_at","updated_at" FROM "atodos" /*application='Todoapp'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mPRAGMA defer_foreign_keys = 0 /*application='Todoapp'*/[0m
+  [1m[35m (0.0ms)[0m  [1m[35mPRAGMA foreign_keys = 1 /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[31mROLLBACK TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (12.7ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" varchar NOT NULL PRIMARY KEY) /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[32mINSERT INTO "schema_migrations" (version) VALUES (0) /*application='Todoapp'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" varchar NOT NULL PRIMARY KEY, "value" varchar, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.1ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('environment', 'development', '2025-05-02 12:19:51.520925', '2025-05-02 12:19:51.520927') RETURNING "key" /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.0ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'schema_sha1' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.1ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('schema_sha1', '304fe853693c8703e374a9e1a59433c7d63e9ef6', '2025-05-02 12:19:51.530786', '2025-05-02 12:19:51.530788') RETURNING "key" /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Migrating to CreateUsers (20250502121439)
+  [1m[36mTRANSACTION (2.9ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (9.4ms)[0m  [1m[35mCREATE TABLE "users" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "email_address" varchar NOT NULL, "password_digest" varchar NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_users_on_email_address" ON "users" ("email_address") /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.9ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20250502121439') RETURNING "version" /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT TRANSACTION /*application='Todoapp'*/[0m
+Migrating to CreateSessions (20250502121440)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (2.7ms)[0m  [1m[35mCREATE TABLE "sessions" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "user_id" integer NOT NULL, "ip_address" varchar, "user_agent" varchar, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL, CONSTRAINT "fk_rails_758836b4f0"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_sessions_on_user_id" ON "sessions" ("user_id") /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20250502121440') RETURNING "version" /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT TRANSACTION /*application='Todoapp'*/[0m
+Migrating to CreateTodos (20250502121441)
+  [1m[36mTRANSACTION (1.0ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[35m (3.0ms)[0m  [1m[35mCREATE TABLE "todos" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar NOT NULL, "description" text, "completed" boolean DEFAULT 0, "due_date" datetime(6), "user_id" integer NOT NULL, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL, CONSTRAINT "fk_rails_d94154aa95"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+) /*application='Todoapp'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE INDEX "index_todos_on_user_id" ON "todos" ("user_id") /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20250502121441') RETURNING "version" /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mCOMMIT TRANSACTION /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:19:58 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Processing by TodosController#index as HTML
+Redirected to http://127.0.0.1:3000/session/new
+Filter chain halted as :require_authentication rendered or redirected
+Completed 302 Found in 25ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/session/new" for 127.0.0.1 at 2025-05-02 14:19:58 +0200
+Processing by SessionsController#new as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering sessions/new.html.erb within layouts/application
+  Rendered sessions/new.html.erb within layouts/application (Duration: 6.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 13.9ms | GC: 0.0ms)
+Completed 200 OK in 47ms (Views: 18.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[36mUser Create (4.4ms)[0m  [1m[32mINSERT INTO "users" ("email_address", "password_digest", "created_at", "updated_at") VALUES ('karsten@grafana.com', '$2a$12$Bh94Yqq1IKGc/HpGpzlI/.AwE23u501sHYV2G..etd/Uihl41tXgy', '2025-05-02 12:23:52.404456', '2025-05-02 12:23:52.404456') RETURNING "id" /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (5.2ms)[0m  [1m[35mCOMMIT TRANSACTION /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application='Todoapp'*/[0m
+  [1m[36mUser Create (0.9ms)[0m  [1m[32mINSERT INTO "users" ("email_address", "password_digest", "created_at", "updated_at") VALUES ('johannes@grafana.com', '$2a$12$cs9mIu24/hQkRfZ8jtowb.yO7g6wM/SwZKq3vL7pGlGZJOq4gLoOG', '2025-05-02 12:24:04.771405', '2025-05-02 12:24:04.771405') RETURNING "id" /*application='Todoapp'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mCOMMIT TRANSACTION /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Started GET "/session/new" for 127.0.0.1 at 2025-05-02 14:24:25 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.7ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Processing by SessionsController#new as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering sessions/new.html.erb within layouts/application
+  Rendered sessions/new.html.erb within layouts/application (Duration: 11.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 20.0ms | GC: 0.0ms)
+Completed 200 OK in 62ms (Views: 25.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/session" for 127.0.0.1 at 2025-05-02 14:24:40 +0200
+Processing by SessionsController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "email_address" => "[FILTERED]", "password" => "[FILTERED]", "commit" => "Sign in"}
+[31mUnpermitted parameters: :authenticity_token, :commit. Context: { controller: SessionsController, action: create, request: #<ActionDispatch::Request:0x00007f9d879a9260>, params: {"authenticity_token" => "[FILTERED]", "email_address" => "[FILTERED]", "password" => "[FILTERED]", "commit" => "Sign in", "controller" => "sessions", "action" => "create"} }[0m
+  [1m[36mUser Load (0.2ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = 'karsten@grafana.com' LIMIT 1 /*action='create',application='Todoapp',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:9:in 'SessionsController#create'
+  [1m[36mTRANSACTION (1.3ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='create',application='Todoapp',controller='sessions'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:42:in 'Authentication#start_new_session_for'
+  [1m[36mSession Create (10.9ms)[0m  [1m[32mINSERT INTO "sessions" ("user_id", "ip_address", "user_agent", "created_at", "updated_at") VALUES (1, '127.0.0.1', 'Mozilla/5.0 (X11; Linux x86_64; rv:137.0) Gecko/20100101 Firefox/137.0', '2025-05-02 12:24:40.756643', '2025-05-02 12:24:40.756643') RETURNING "id" /*action='create',application='Todoapp',controller='sessions'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:42:in 'Authentication#start_new_session_for'
+  [1m[36mTRANSACTION (3.8ms)[0m  [1m[35mCOMMIT TRANSACTION /*action='create',application='Todoapp',controller='sessions'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:42:in 'Authentication#start_new_session_for'
+Redirected to http://127.0.0.1:3000/todos
+Completed 302 Found in 358ms (ActiveRecord: 24.2ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:24:40 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 16.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 18.8ms | GC: 0.0ms)
+Completed 200 OK in 74ms (Views: 20.1ms | ActiveRecord: 0.5ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:25:00 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "Create an API", "description" => "Some REST API would do", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.8ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  Rendered todos/index.html.erb within layouts/application (Duration: 30.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 32.1ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 52ms (ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+  
+ActionView::Template::Error (undefined method 'any?' for nil)
+Caused by: NoMethodError (undefined method 'any?' for nil)
+
+Information for: ActionView::Template::Error (undefined method 'any?' for nil):
+    29: 
+    30:   <div>
+    31:     <div>
+    32:       <% if @todos.any? %>
+    33:         <% @todos.each do |todo| %>
+    34:           <div>
+    35:             <%= button_to toggle_todo_path(todo), method: :patch do %>
+  
+app/views/todos/index.html.erb:32
+app/controllers/todos_controller.rb:13:in 'TodosController#create'
+
+Information for cause: NoMethodError (undefined method 'any?' for nil):
+  
+app/views/todos/index.html.erb:32
+app/controllers/todos_controller.rb:13:in 'TodosController#create'
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:30:37 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "Create an API", "description" => "Some REST API would do", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (3.6ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  Rendered todos/index.html.erb within layouts/application (Duration: 8.2ms | GC: 3.1ms)
+  Rendered layout layouts/application.html.erb (Duration: 8.5ms | GC: 3.1ms)
+Completed 500 Internal Server Error in 97ms (ActiveRecord: 3.6ms (1 query, 0 cached) | GC: 17.8ms)
+
+
+  
+ActionView::Template::Error (undefined method 'each' for nil)
+Caused by: NoMethodError (undefined method 'each' for nil)
+
+Information for: ActionView::Template::Error (undefined method 'each' for nil):
+    30:   <div>
+    31:     <div>
+    32:       <% if @todos.nil? %>
+    33:         <% @todos.each do |todo| %>
+    34:           <div>
+    35:             <%= button_to toggle_todo_path(todo), method: :patch do %>
+    36:               <% if todo.completed %>
+  
+app/views/todos/index.html.erb:33
+app/controllers/todos_controller.rb:13:in 'TodosController#create'
+
+Information for cause: NoMethodError (undefined method 'each' for nil):
+  
+app/views/todos/index.html.erb:33
+app/controllers/todos_controller.rb:13:in 'TodosController#create'
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:30:55 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "Create an API", "description" => "Some REST API would do", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (1.2ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:10:in 'TodosController#create'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mROLLBACK TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:10:in 'TodosController#create'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  Rendered todos/index.html.erb within layouts/application (Duration: 8.5ms | GC: 3.4ms)
+  Rendered layout layouts/application.html.erb (Duration: 13.4ms | GC: 6.4ms)
+Completed 200 OK in 112ms (Views: 17.1ms | ActiveRecord: 8.2ms (1 query, 0 cached) | GC: 33.9ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:31:07 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "This didn't work", "description" => "1234", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  Rendered todos/index.html.erb within layouts/application (Duration: 10.9ms | GC: 1.1ms)
+  Rendered layout layouts/application.html.erb (Duration: 12.3ms | GC: 1.1ms)
+Completed 200 OK in 34ms (Views: 13.8ms | ActiveRecord: 0.1ms (1 query, 0 cached) | GC: 4.6ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:32:58 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 11.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 12.6ms | GC: 0.0ms)
+Completed 200 OK in 51ms (Views: 13.9ms | ActiveRecord: 2.8ms (2 queries, 0 cached) | GC: 0.5ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:33:06 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "New", "description" => "11233", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:10:in 'TodosController#create'
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mROLLBACK TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:10:in 'TodosController#create'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  Rendered todos/index.html.erb within layouts/application (Duration: 5.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.1ms | GC: 0.0ms)
+Completed 200 OK in 26ms (Views: 7.0ms | ActiveRecord: 1.0ms (1 query, 0 cached) | GC: 0.2ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:33:06 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "", "description" => "", "due_date" => ""}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  Rendered todos/index.html.erb within layouts/application (Duration: 2.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.4ms | GC: 0.0ms)
+Completed 200 OK in 21ms (Views: 4.3ms | ActiveRecord: 0.1ms (1 query, 0 cached) | GC: 0.3ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:33:08 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "", "description" => "", "due_date" => ""}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  Rendered todos/index.html.erb within layouts/application (Duration: 0.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 17ms (Views: 2.6ms | ActiveRecord: 0.1ms (1 query, 0 cached) | GC: 0.3ms)
+
+
+  [1m[36mUser Load (2.3ms)[0m  [1m[34mSELECT "users".* FROM "users" /* loading for pp */ LIMIT 11 /*application='Todoapp'*/[0m
+  [1m[36mTodo Load (0.7ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /* loading for pp */ LIMIT 11 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:34:35 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.7ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 19.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 32.7ms | GC: 0.0ms)
+Completed 200 OK in 154ms (Views: 36.4ms | ActiveRecord: 7.2ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:34:42 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "New", "description" => "some", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (1.6ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mTRANSACTION (1.8ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:10:in 'TodosController#create'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[31mROLLBACK TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:10:in 'TodosController#create'
+Redirected to http://127.0.0.1:3000/todos
+Completed 302 Found in 68ms (ActiveRecord: 9.0ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:34:42 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.4ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 12.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 14.1ms | GC: 0.0ms)
+Completed 200 OK in 38ms (Views: 15.5ms | ActiveRecord: 0.3ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:38:04 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.6ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 16.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 19.3ms | GC: 0.0ms)
+Completed 200 OK in 100ms (Views: 20.4ms | ActiveRecord: 5.5ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:38:20 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "API", "description" => "After this is working", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mUser Load (0.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/current.rb:3:in 'Current#user'
+Completed 500 Internal Server Error in 79ms (ActiveRecord: 0.7ms (2 queries, 0 cached) | GC: 32.3ms)
+
+
+  
+NoMethodError (undefined method 'todos' for an instance of User):
+  
+app/controllers/todos_controller.rb:9:in 'TodosController#create'
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:38:38 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (2.3ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 6.9ms | GC: 2.2ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.3ms | GC: 2.8ms)
+Completed 200 OK in 79ms (Views: 11.6ms | ActiveRecord: 5.6ms (2 queries, 0 cached) | GC: 17.2ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:38:45 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "API", "description" => "1213", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mUser Load (0.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/current.rb:3:in 'Current#user'
+Redirected to http://127.0.0.1:3000/todos
+Completed 302 Found in 66ms (ActiveRecord: 0.7ms (2 queries, 0 cached) | GC: 16.1ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:38:45 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.3ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.4ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 17.9ms | GC: 0.5ms)
+  Rendered layout layouts/application.html.erb (Duration: 20.1ms | GC: 1.1ms)
+Completed 200 OK in 35ms (Views: 20.0ms | ActiveRecord: 0.7ms (2 queries, 0 cached) | GC: 3.2ms)
+
+
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mUser Load (3.0ms)[0m  [1m[34mSELECT "users".* FROM "users" /* loading for pp */ LIMIT 11 /*application='Todoapp'*/[0m
+  [1m[36mTodo Load (0.6ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /* loading for pp */ LIMIT 11 /*application='Todoapp'*/[0m
+  [1m[36mUser Load (0.3ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mUser Load (0.4ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:41:38 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.8ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.2ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 19.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 29.9ms | GC: 0.0ms)
+Completed 200 OK in 144ms (Views: 33.2ms | ActiveRecord: 7.6ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:41:48 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "API", "description" => "REST would be fine", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (1.4ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mUser Load (0.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/current.rb:3:in 'Current#user'
+Completed 422 Unprocessable Content in 103ms (ActiveRecord: 2.9ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActiveRecord::RecordInvalid (Validation failed: Title can't be blank):
+  
+app/controllers/todos_controller.rb:10:in 'TodosController#create'
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:42:54 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.3ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.6ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 18.5ms | GC: 2.8ms)
+  Rendered layout layouts/application.html.erb (Duration: 20.8ms | GC: 4.0ms)
+Completed 200 OK in 119ms (Views: 22.4ms | ActiveRecord: 4.9ms (2 queries, 0 cached) | GC: 16.4ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:43:01 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "API", "description" => "REST", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mUser Load (0.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/current.rb:3:in 'Current#user'
+Completed 500 Internal Server Error in 44ms (ActiveRecord: 0.4ms (2 queries, 0 cached) | GC: 2.9ms)
+
+
+  
+ActiveModel::ForbiddenAttributesError (ActiveModel::ForbiddenAttributesError):
+  
+app/controllers/todos_controller.rb:9:in 'TodosController#create'
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:44:59 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.7ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 11.5ms | GC: 2.6ms)
+  Rendered layout layouts/application.html.erb (Duration: 13.2ms | GC: 3.2ms)
+Completed 200 OK in 74ms (Views: 15.3ms | ActiveRecord: 3.8ms (2 queries, 0 cached) | GC: 19.1ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:45:05 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "APi", "description" => "123", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mUser Load (0.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/current.rb:3:in 'Current#user'
+Completed 500 Internal Server Error in 39ms (ActiveRecord: 0.4ms (2 queries, 0 cached) | GC: 10.1ms)
+
+
+  
+NameError (undefined local variable or method 'todo_params' for an instance of TodosController):
+  
+app/controllers/todos_controller.rb:9:in 'TodosController#create'
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:46:21 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  Rendered todos/index.html.erb within layouts/application (Duration: 6.6ms | GC: 1.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.4ms | GC: 1.2ms)
+Completed 200 OK in 57ms (Views: 11.9ms | ActiveRecord: 3.4ms (2 queries, 0 cached) | GC: 13.0ms)
+
+
+Started POST "/todos" for 127.0.0.1 at 2025-05-02 14:46:27 +0200
+Processing by TodosController#create as HTML
+  Parameters: {"authenticity_token" => "[FILTERED]", "todo" => {"title" => "API", "description" => "1234", "due_date" => "2025-05-02"}, "commit" => "Add Todo"}
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  [1m[36mUser Load (0.2ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/current.rb:3:in 'Current#user'
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:13:in 'TodosController#create'
+  [1m[36mTodo Create (2.3ms)[0m  [1m[32mINSERT INTO "todos" ("title", "description", "completed", "due_date", "user_id", "created_at", "updated_at") VALUES ('API', '1234', 0, '2025-05-02 00:00:00', 1, '2025-05-02 12:46:27.652889', '2025-05-02 12:46:27.652889') RETURNING "id" /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:13:in 'TodosController#create'
+  [1m[36mTRANSACTION (3.4ms)[0m  [1m[35mCOMMIT TRANSACTION /*action='create',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/todos_controller.rb:13:in 'TodosController#create'
+Redirected to http://127.0.0.1:3000/todos
+Completed 302 Found in 91ms (ActiveRecord: 6.9ms (3 queries, 0 cached) | GC: 15.5ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:46:27 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.1ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 15.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 15.5ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 26ms (ActiveRecord: 0.2ms (3 queries, 0 cached) | GC: 1.0ms)
+
+
+  
+ActionView::Template::Error (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff4177f0518>)
+Caused by: NoMethodError (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff4177f0518>)
+
+Information for: ActionView::Template::Error (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff4177f0518>):
+    32:       <% if !@todos.nil? && @todos.any? %>
+    33:         <% @todos.each do |todo| %>
+    34:           <div>
+    35:             <%= button_to toggle_todo_path(todo), method: :patch do %>
+    36:               <% if todo.completed %>
+    37:                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+    38:                   <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+  
+app/views/todos/index.html.erb:35
+app/views/todos/index.html.erb:33
+
+Information for cause: NoMethodError (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff4177f0518>):
+  
+app/views/todos/index.html.erb:35
+app/views/todos/index.html.erb:33
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:53:34 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (1.3ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.3ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.2ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 16.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 16.5ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 54ms (ActiveRecord: 1.7ms (3 queries, 0 cached) | GC: 1.8ms)
+
+
+  
+ActionView::Template::Error (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>)
+Caused by: NoMethodError (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>)
+
+Information for: ActionView::Template::Error (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>):
+    32:       <% if !@todos.nil? && @todos.any? %>
+    33:         <% @todos.each do |todo| %>
+    34:           <div>
+    35:             <%= button_to toggle_todo_path(todo), method: :patch do %>
+    36:               <% if todo.completed %>
+    37:                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+    38:                   <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+  
+app/views/todos/index.html.erb:35
+app/views/todos/index.html.erb:33
+
+Information for cause: NoMethodError (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>):
+  
+app/views/todos/index.html.erb:35
+app/views/todos/index.html.erb:33
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:53:38 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.0ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.0ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 5.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.6ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 23ms (ActiveRecord: 0.2ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActionView::Template::Error (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>)
+Caused by: NoMethodError (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>)
+
+Information for: ActionView::Template::Error (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>):
+    32:       <% if !@todos.nil? && @todos.any? %>
+    33:         <% @todos.each do |todo| %>
+    34:           <div>
+    35:             <%= button_to toggle_todo_path(todo), method: :patch do %>
+    36:               <% if todo.completed %>
+    37:                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+    38:                   <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+  
+app/views/todos/index.html.erb:35
+app/views/todos/index.html.erb:33
+
+Information for cause: NoMethodError (undefined method 'toggle_todo_path' for an instance of #<Class:0x00007ff41772eb20>):
+  
+app/views/todos/index.html.erb:35
+app/views/todos/index.html.erb:33
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:57:15 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.7ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.9ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 28.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 30.0ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 151ms (ActiveRecord: 8.2ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActionView::Template::Error (undefined method 'edit_todo_path' for an instance of #<Class:0x00007f9f22c14300>)
+Caused by: NoMethodError (undefined method 'edit_todo_path' for an instance of #<Class:0x00007f9f22c14300>)
+
+Information for: ActionView::Template::Error (undefined method 'edit_todo_path' for an instance of #<Class:0x00007f9f22c14300>):
+    57:             </div>
+    58:             
+    59:             <div>
+    60:               <%= link_to edit_todo_path(todo) do %>
+    61:                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+    62:                   <path d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z" />
+    63:                 </svg>
+  
+app/views/todos/index.html.erb:60
+app/views/todos/index.html.erb:33
+
+Information for cause: NoMethodError (undefined method 'edit_todo_path' for an instance of #<Class:0x00007f9f22c14300>):
+  
+app/views/todos/index.html.erb:60
+app/views/todos/index.html.erb:33
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 14:57:35 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.5ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (1.7ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 34.7ms | GC: 1.4ms)
+  Rendered layout layouts/application.html.erb (Duration: 42.1ms | GC: 2.6ms)
+Completed 200 OK in 115ms (Views: 45.2ms | ActiveRecord: 5.5ms (3 queries, 0 cached) | GC: 4.6ms)
+
+
+Started PATCH "/todos.1" for 127.0.0.1 at 2025-05-02 14:58:46 +0200
+  
+ActionController::RoutingError (No route matches [PATCH] "/todos.1"):
+  
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 15:00:39 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.1ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 20.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 21.5ms | GC: 0.0ms)
+Completed 200 OK in 101ms (Views: 23.5ms | ActiveRecord: 2.7ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 15:01:13 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.1ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 11.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 12.9ms | GC: 0.0ms)
+Completed 200 OK in 58ms (Views: 14.2ms | ActiveRecord: 2.6ms (3 queries, 0 cached) | GC: 2.8ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 15:01:40 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.1ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 17.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 18.4ms | GC: 0.0ms)
+Completed 200 OK in 54ms (Views: 22.0ms | ActiveRecord: 1.6ms (3 queries, 0 cached) | GC: 1.6ms)
+
+
+Started GET "/todos" for 127.0.0.1 at 2025-05-02 15:01:42 +0200
+Processing by TodosController#index as HTML
+  [1m[36mSession Load (0.6ms)[0m  [1m[34mSELECT "sessions".* FROM "sessions" WHERE "sessions"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/concerns/authentication.rb:29:in 'Authentication#find_session_by_cookie'
+  Rendering layout layouts/application.html.erb
+  Rendering todos/index.html.erb within layouts/application
+  [1m[36mTodo Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM "todos" LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:32
+  [1m[36mTodo Load (0.0ms)[0m  [1m[34mSELECT "todos".* FROM "todos" /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/views/todos/index.html.erb:33
+  Rendered todos/index.html.erb within layouts/application (Duration: 10.8ms | GC: 0.5ms)
+  Rendered layout layouts/application.html.erb (Duration: 11.6ms | GC: 0.5ms)
+Completed 200 OK in 24ms (Views: 12.8ms | ActiveRecord: 0.7ms (3 queries, 0 cached) | GC: 0.5ms)
+
+

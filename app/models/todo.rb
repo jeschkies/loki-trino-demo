@@ -5,4 +5,8 @@ class Todo < ApplicationRecord
   
   scope :completed, -> { where(completed: true) }
   scope :incomplete, -> { where(completed: false) }
+
+  def toggle!
+    update(completed: !completed)
+  end
 end
