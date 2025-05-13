@@ -13,6 +13,8 @@ class Api::V1::TodosController < ActionController::API
   end
 
   def index
+    logger.info "msg='listing todos' user_id=#{@user.id}"
+
     @todos = @user.todos
     render json: @todos.to_json
   end
@@ -25,6 +27,9 @@ class Api::V1::TodosController < ActionController::API
 
   def toggle_todo
     @todo = Todo.find(params[:id])
+
+    logger.info "msg='toggling todo' user_id=#{@user.id} todo_id=#{@todo.id} before=#{@todo.completed}"
+
     @todo.toggle!
     @todo.save!
     render json: @todo.to_json
