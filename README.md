@@ -1,24 +1,25 @@
-# README
+# Loki Trino Connector Demo
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is a simpler demo of connecting Trino with Loki and PostgreSQL.
 
-Things you may want to cover:
+A demo Rails application supports multiple users with todos. The todos can be
+created, listed and toggled to mark them as complete or not.
 
-* Ruby version
+The connector reads logs from the app ingested into Loki and joins them with the
+user table.
 
-* System dependencies
+## Demo Todo App
 
-* Configuration
+The app has a simple API. Users are authenticated by their ID passed in the
+`X-Scope-OrgID` header.
 
-* Database creation
+*list*
+```
+curl -vG -H "X-Scope-OrgID: 1" "http://localhost:3000/api/v1/todos"
+```
 
-* Database initialization
+*toggle*
+```
+curl -vG --request PATCH -H "X-Scope-OrgID: 1" "http://localhost:3000/api/v1/todos/1"
+```
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...

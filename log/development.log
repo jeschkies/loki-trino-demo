@@ -2003,3 +2003,60 @@ Processing by Api::V1::TodosController#index as JSON
 Completed 200 OK in 14ms (Views: 0.3ms | ActiveRecord: 1.7ms (2 queries, 0 cached) | GC: 0.0ms)
 
 
+Started GET "/api/v1/todos" for ::1 at 2025-05-13 15:06:56 +0200
+Processing by Api::V1::TodosController#index as JSON
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:6:in 'Api::V1::TodosController#authenticate'
+  [1m[36mTodo Load (0.1ms)[0m  [1m[34mSELECT "todos".* FROM "todos" WHERE "todos"."user_id" = 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:17:in 'Api::V1::TodosController#index'
+Completed 200 OK in 32ms (Views: 0.1ms | ActiveRecord: 0.7ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started PATCH "/api/v1/todos/1" for ::1 at 2025-05-13 15:07:33 +0200
+Processing by Api::V1::TodosController#toggle_todo as JSON
+  Parameters: {"id" => "1"}
+  [1m[36mUser Load (0.2ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:6:in 'Api::V1::TodosController#authenticate'
+  [1m[36mTodo Load (0.2ms)[0m  [1m[34mSELECT "todos".* FROM "todos" WHERE "todos"."id" = 1 LIMIT 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:27:in 'Api::V1::TodosController#toggle_todo'
+  [1m[36mTRANSACTION (1.0ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+  [1m[36mTodo Update (2.4ms)[0m  [1m[33mUPDATE "todos" SET "completed" = 1, "updated_at" = '2025-05-13 13:07:33.258590' WHERE "todos"."id" = 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+  [1m[36mTRANSACTION (2.8ms)[0m  [1m[35mCOMMIT TRANSACTION /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+Completed 200 OK in 65ms (Views: 0.1ms | ActiveRecord: 6.6ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+Started PATCH "/api/v1/todos/1" for ::1 at 2025-05-13 15:07:38 +0200
+Processing by Api::V1::TodosController#toggle_todo as JSON
+  Parameters: {"id" => "1"}
+  [1m[36mUser Load (0.2ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:6:in 'Api::V1::TodosController#authenticate'
+  [1m[36mTodo Load (0.2ms)[0m  [1m[34mSELECT "todos".* FROM "todos" WHERE "todos"."id" = 1 LIMIT 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:27:in 'Api::V1::TodosController#toggle_todo'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+  [1m[36mTodo Update (1.8ms)[0m  [1m[33mUPDATE "todos" SET "completed" = 0, "updated_at" = '2025-05-13 13:07:38.027068' WHERE "todos"."id" = 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+  [1m[36mTRANSACTION (0.9ms)[0m  [1m[35mCOMMIT TRANSACTION /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+Completed 200 OK in 22ms (Views: 0.1ms | ActiveRecord: 2.4ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+Started PATCH "/api/v1/todos/1" for ::1 at 2025-05-13 15:07:39 +0200
+Processing by Api::V1::TodosController#toggle_todo as JSON
+  Parameters: {"id" => "1"}
+  [1m[36mUser Load (0.5ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:6:in 'Api::V1::TodosController#authenticate'
+  [1m[36mTodo Load (0.3ms)[0m  [1m[34mSELECT "todos".* FROM "todos" WHERE "todos"."id" = 1 LIMIT 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:27:in 'Api::V1::TodosController#toggle_todo'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+  [1m[36mTodo Update (1.5ms)[0m  [1m[33mUPDATE "todos" SET "completed" = 1, "updated_at" = '2025-05-13 13:07:39.362761' WHERE "todos"."id" = 1 /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mCOMMIT TRANSACTION /*action='toggle_todo',application='Todoapp',controller='todos'*/[0m
+  ↳ app/models/todo.rb:10:in 'Todo#toggle!'
+Completed 200 OK in 12ms (Views: 0.1ms | ActiveRecord: 2.2ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
