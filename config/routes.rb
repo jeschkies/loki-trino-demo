@@ -10,4 +10,12 @@ Rails.application.routes.draw do
   post "/todos", to: "todos#create"
   patch "/todos/:id", to: "todos#toggle_todo"
 
+  namespace :api, defaults: { format: :json } do
+    namespace :v1 do
+      get "/todos", to: "todos#index"
+      post "/todos", to: "todos#create"
+      patch "/todos/:id", to: "todos#toggle_todo"
+    end
+  end
+
 end
