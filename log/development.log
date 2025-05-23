@@ -2077,3 +2077,34 @@ msg='Listing todos' user_id=1
 Completed 200 OK in 87ms (Views: 0.2ms | ActiveRecord: 6.7ms (2 queries, 0 cached) | GC: 0.0ms)
 
 
+  [1m[36mActiveRecord::InternalMetadata Load (0.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Started GET "/todos" for 127.0.0.1 at 2025-05-23 16:22:04 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.7ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Todoapp'*/[0m
+Processing by TodosController#index as HTML
+Redirected to http://localhost:3000/session/new
+Filter chain halted as :require_authentication rendered or redirected
+Completed 302 Found in 27ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/session/new" for 127.0.0.1 at 2025-05-23 16:22:04 +0200
+Processing by SessionsController#new as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering sessions/new.html.erb within layouts/application
+  Rendered sessions/new.html.erb within layouts/application (Duration: 5.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 14.2ms | GC: 0.0ms)
+Completed 200 OK in 52ms (Views: 18.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/assets/application-8b441ae0.css" for 127.0.0.1 at 2025-05-23 16:22:04 +0200
+Started GET "/api/v1/todos" for ::1 at 2025-05-23 16:22:45 +0200
+Processing by Api::V1::TodosController#index as JSON
+  [1m[36mUser Load (0.3ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 1 LIMIT 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:6:in 'Api::V1::TodosController#authenticate'
+msg='listing todos' user_id=1
+  [1m[36mTodo Load (0.1ms)[0m  [1m[34mSELECT "todos".* FROM "todos" WHERE "todos"."user_id" = 1 /*action='index',application='Todoapp',controller='todos'*/[0m
+  ↳ app/controllers/api/v1/todos_controller.rb:19:in 'Api::V1::TodosController#index'
+Completed 200 OK in 102ms (Views: 0.1ms | ActiveRecord: 7.9ms (2 queries, 0 cached) | GC: 0.0ms)
+
+

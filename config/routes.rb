@@ -17,5 +17,4 @@ Rails.application.routes.draw do
       patch "/todos/:id", to: "todos#toggle_todo"
     end
   end
-
 end

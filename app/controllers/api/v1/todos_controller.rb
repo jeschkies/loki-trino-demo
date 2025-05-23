@@ -34,5 +34,4 @@ class Api::V1::TodosController < ActionController::API
     @todo.save!
     render json: @todo.to_json
   end
-  
 end

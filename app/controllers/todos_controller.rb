@@ -21,5 +21,4 @@ class TodosController < ApplicationController
     @todo.save!
     render :index, notice: "Todo updated successfully"
   end
-
 end
