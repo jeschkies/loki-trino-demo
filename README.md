@@ -10,6 +10,7 @@ user table.
 
 ## Demo Todo App
 
+
 The app has a simple API. Users are authenticated by their ID passed in the
 `X-Scope-OrgID` header.
 
@@ -23,3 +24,9 @@ curl -vG -H "X-Scope-OrgID: 1" "http://localhost:3000/api/v1/todos"
 curl -vG --request PATCH -H "X-Scope-OrgID: 1" "http://localhost:3000/api/v1/todos/1"
 ```
 
+
+Run the app, Loki, Trino and Postges.
+
+```
+RAILS_MASTER_KEY="$(cat config/master.key)" docker compose up --build
+```
