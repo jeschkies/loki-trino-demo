@@ -8,3 +8,6 @@ datasources:
       httpHeaderName1: 'X-Scope-OrgID'
     secureJsonData:
       httpHeaderValue1: '1'
+  - name: Trino
+    type: trino-datasource
+    url: http://trino:8080

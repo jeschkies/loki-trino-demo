@@ -29,10 +29,12 @@ services:
     image: grafana/grafana
     depends_on:
       - loki
+      - trino
     environment:
       - GF_PATHS_PROVISIONING=/etc/config/grafana/provisioning
       - GF_AUTH_ANONYMOUS_ENABLED=true
       - GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
+      - GF_INSTALL_PLUGINS=trino-datasource
     ports:
       - 3000:3000
     volumes:
@@ -76,6 +78,19 @@ services:
     depends_on:
       web:
         condition: service_started
+
+  trino:
+    image: trinodb/trino:475
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    environment:
+      - TRINO_MAX_MEMORY=1G
+      - TRINO_MAX_MEMORY=1G
+    volumes:
+      - ./trino/catalog:/etc/trino/catalog
 
 volumes:
   postgres_data:
