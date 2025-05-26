@@ -39,7 +39,7 @@ services:
       - ./config/datasource.yaml:/etc/config/grafana/provisioning/datasources/ds.yaml
 
   web:
-    logging:
+    logging: &logging
       driver: loki-compose
       options:
         loki-url: "http://localhost:3100/loki/api/v1/push"
@@ -58,6 +58,24 @@ services:
       DATABASE_USERNAME: postgres
       DATABASE_PASSWORD: postgres
       RAILS_MASTER_KEY: ${RAILS_MASTER_KEY}
+    
+  k6:
+    logging:
+      <<: *logging
+    image: grafana/k6:1.0.0
+    volumes:
+      - ./k6:/home/k6/app
+    command:
+      - run
+      - --duration
+      - 5m
+      - app/workload.js
+    environment:
+      - ENDPOINT=http://web:80/api/v1/todos
+      - NUMBER_OF_USERS=2
+    depends_on:
+      web:
+        condition: service_started
 
 volumes:
   postgres_data:
