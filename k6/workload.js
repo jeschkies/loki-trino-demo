@@ -22,6 +22,14 @@ export default function () {
     'is status 200': (r) => r.status === 200,
   });
 
-  // Sleep for 1 second to simulate real-world usage
-  sleep(1);
+  // Sleep following a zipf distribution - one user waits much longer than others
+  const maxWait = 10; // Max wait of 10s
+  const minWait = 0.05; // Min wait of 50ms
+  
+  // Use user ID to determine wait time - user 1 waits longest
+  const waitTime = user === 1 
+    ? maxWait 
+    : maxWait / Math.pow(user, 2) + minWait; // Zipf-like distribution
+  
+  sleep(waitTime);
 }

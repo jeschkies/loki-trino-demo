@@ -21,7 +21,6 @@ services:
     image: grafana/loki:3.5.1
     command:
       - -config.file=/etc/loki/local-config.yaml
-      - -auth.enabled=true
     ports:
       - "3100:3100"
 
@@ -46,7 +45,6 @@ services:
       options:
         loki-url: "http://localhost:3100/loki/api/v1/push"
         loki-retries: "1"
-        loki-tenant-id: "1"
     build: .
     volumes:
       - .:/app
@@ -70,17 +68,17 @@ services:
     command:
       - run
       - --duration
-      - 5m
+      - 10m
       - app/workload.js
     environment:
       - ENDPOINT=http://web:80/api/v1/todos
-      - NUMBER_OF_USERS=2
+      - NUMBER_OF_USERS=10
     depends_on:
       web:
         condition: service_started
 
   trino:
-    image: trinodb/trino:475
+    image: karsten:476-SNAPSHOT-ppc64le
     depends_on:
       db:
         condition: service_healthy
